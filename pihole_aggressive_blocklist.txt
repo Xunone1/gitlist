@@ -1,0 +1,75 @@
+# Aggressive Pi-hole Blocklist
+# Focus: Ads, analytics, telemetry, crash reporting, and tracking domains.
+# WARNING: May break certain updates, authentication, fonts, and services.
+
+# --- Telemetry & Crash Reporting ---
+v10.events.data.microsoft.com
+vortex.data.microsoft.com
+settings-win.data.microsoft.com
+watson.telemetry.microsoft.com
+telemetry.microsoft.com
+telemetry.dropbox.com
+telemetry.crashlytics.com
+telemetry.mozilla.org
+incoming.telemetry.mozilla.org
+detectportal.firefox.com
+ocsp.apple.com
+smpub.services.mozilla.com
+ocsp.apple.com
+ocsp2.apple.com
+swscan.apple.com
+radar.apple.com
+telemetry.akamai.com
+
+# --- Google Services ---
+clients4.google.com
+clients6.google.com
+update.googleapis.com
+adservices.google.com
+fonts.googleapis.com
+fonts.gstatic.com
+
+# --- Ad & Tracking (same as conservative + extra) ---
+doubleclick.net
+adservice.google.com
+googleadservices.com
+googlesyndication.com
+google-analytics.com
+stats.g.doubleclick.net
+pagead2.googlesyndication.com
+adnxs.com
+ads.pubmatic.com
+adsafeprotected.com
+adform.net
+criteo.com
+rubiconproject.com
+openx.net
+adroll.com
+advertising.com
+adserver.adtech.de
+2mdn.net
+servedby-buysellads.com
+scorecardresearch.com
+quantserve.com
+doubleverify.com
+moatads.com
+truste.com
+ads.yahoo.com
+s.yimg.com
+ads.twitter.com
+analytics.twitter.com
+pixel.facebook.com
+connect.facebook.net
+facebook.net
+facebook.com
+fbcdn.net
+ads.linkedin.com
+px.ads.linkedin.com
+adsafe.org
+imrworldwide.com
+bing.com/bingads
+ads.youtube.com
+ytimg.com
+amazon-adsystem.com
+adzerk.net
+perf.overture.com

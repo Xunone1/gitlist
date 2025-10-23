@@ -1,0 +1,46 @@
+# Conservative Pi-hole Blocklist (safe baseline)
+# Focus: ads, analytics, major trackers; avoids telemetry that breaks updates/apps.
+
+# Google Ads/Analytics
+doubleclick.net
+googleadservices.com
+googlesyndication.com
+google-analytics.com
+stats.g.doubleclick.net
+pagead2.googlesyndication.com
+adservice.google.com
+
+# Facebook
+pixel.facebook.com
+connect.facebook.net
+
+# Twitter
+ads.twitter.com
+analytics.twitter.com
+
+# Microsoft Advertising
+bing.com/bingads
+
+# Amazon Ads
+amazon-adsystem.com
+
+# Generic Ad Networks
+adnxs.com
+ads.pubmatic.com
+adsafeprotected.com
+adform.net
+criteo.com
+rubiconproject.com
+openx.net
+adroll.com
+advertising.com
+scorecardresearch.com
+quantserve.com
+doubleverify.com
+moatads.com
+ads.yahoo.com
+s.yimg.com
+ads.linkedin.com
+
+# Privacy/Tracking networks
+truste.com
